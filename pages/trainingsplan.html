@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <title>Dein Trainingsplan</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="../js/main.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    
+</head>
+
+<body>
+    <header class="überschriften">Plangenerator</header>
+    <!-- <button class="zurueckBotton">zurück</button> -->
+
+  <div class="plangenerator">
+    <h2>Generieren Sie ihren Plan</h2>
+
+    <label>Ziel:</label>
+    <div class="options">
+      <input type="radio" name="ziel" value="Muskelaufbau"> Muskelaufbau<br>
+      <input type="radio" name="ziel" value="Fettabbau"> Fettabbau<br>
+      <input type="radio" name="ziel" value="Ausdauer"> Ausdauer verbessern<br>
+      <input type="radio" name="ziel" value="Allgemein"> Allgemeine Fitness
+    </div> <br>
+
+    <label>Training pro Woche:</label>
+    <select class="selectGenerator" id="häufigkeit">
+      <option>2x</option>
+      <option>3x</option>
+      <option>4x</option>
+      <option>5x oder mehr</option>
+    </select> <br>
+
+    <label>Trainingslevel:</label>
+    <select class="selectGenerator" id="level">
+      <option>Anfänger</option>
+      <option>Fortgeschritten</option>
+      <option>Profi</option>
+    </select> <br> 
+
+    <label>Verfügbare Geräte:</label>
+    <div class="options">
+      <input type="checkbox" value="Hanteln"> Hanteln<br>
+      <input type="checkbox" value="Maschinen"> Maschinen<br>
+      <input type="checkbox" value="Körpergewicht"> Körpergewicht<br>
+      <input type="checkbox" value="Resistance Bands"> Resistance Bands
+    </div> <br>
+
+    <label>Trainingsdauer:</label>
+    <select class="selectGenerator" id="dauer">
+      <option>30 Minuten</option>
+      <option>45 Minuten</option>
+      <option>60 Minuten</option>
+    </select> <br>
+
+    <button id="generierenButton">✅ Plan generieren</button>
+
+    <div id="output" class="result"></div>
+    
+  </div>
+
+</body>
+</html>

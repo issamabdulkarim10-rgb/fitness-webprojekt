@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <title>Anmeldung</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="../js/main.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+    <button class="zurueckBotton">zurück</button>
+    <div class="login">
+        <form id="form-konto">
+            <h2 id="h2-konto">Melden Sie sich an</h2>
+            <label for="email">E-mail: </label> 
+            <input type="email" id="email" name="email"> <br>
+            <!-- <div id="error-email" class="error"></div> -->
+
+            <label for="passwort">Passwort:</label> 
+            <input type="password" id="passwort" name="passwort"> <br>
+            <!-- <div id="error-passwort" class="error"></div> -->
+
+            <button type="submit" class="submit-konto" id="submit-konto1">Anmelden</button>
+            <!-- <button type="submit" class="submit-konto" id="submit-konto1">Anmelden</button> -->
+
+            <p><a href="zuruecksetzen.html" id="passwortVergessen">Passwort vergessen?</a></p>
+            <p>Noch kein Konto? <a href="regestrieren.html" id="hierRegestieren">Hier registrieren</a></p>
+        </form>
+
+        <div id="login-benachrichtigung"></div>
+     </div>
+</body>
+
+</html>

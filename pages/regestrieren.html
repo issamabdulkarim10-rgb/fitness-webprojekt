@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <title>Konto-Regestrierung</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="../js/main.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+    <button class="zurueckBotton">zurück</button>
+    <div class="login">
+        <form class="form-konto">
+        <h2>Registrieren Sie sich</h2>
+        <label>Vorname:</label>
+        <input type="text" id="vorname"><br>
+
+        <label>Nachname:</label>
+        <input type="text" id="nachname"><br>
+
+        <label>E-Mail:</label>
+        <input type="email" id="email"><br>
+
+        <label>Benutzername:</label>
+        <input type="text" id="benutzername"><br>
+
+        <label>Passwort:</label>
+        <input type="password" id="passwort"><br> 
+
+        <label>Passwort bestätigen:</label>
+        <input type="password" id="passwortWiederholen"><br>
+         
+        <input type="checkbox" id="agb">
+        <label for="agb">Ich akzeptiere die AGBs</label> <br>
+
+        <button type="submit" class="submit-konto" id="submit-konto3">Registrieren</button>
+    </form>
+    </div>
+</body>
+</html>

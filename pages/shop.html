@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <title>Shop</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="../js/main.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    
+</head>
+
+<body>
+    <header class="überschriften">Unser Shop</header>
+    <button class="zurueckBotton">zurück</button>
+        <div>
+        <a id="warenkorb-anzeige">
+        🛒 Warenkorb: 0 Artikel
+        </a>
+        </div>
+        <button id="zuruecksetzenButton">🗑️ Korb löschen</button>
+        <div class="shop">
+            <div class="shop-box" id="proteinpulver">
+                <div>
+                    <img src="../assets/images/DesignerWhey_908g_DarkCookies_CreamFlavor_2024x2024_shop-Hz8p4pvq_f50ebbb0-b4a5-48a5-8cd0-c65fe58b5503.webp" alt="">
+                    <h3>Designer Whey Protein</h3>
+                    <p class="preis">37,90€</p>
+                    <button class="in-den-Warenkorb">In den Warenkorb</button>
+                </div>
+
+                <div>
+                    <img src="../assets/images/Fruity_WheyIsolate_1000g_GreenAppleFlavor_2024x2024_shop-jFzvhHSI_55ae758b-170d-48fc-a1ac-63dbc56c26e3.webp" alt="">
+                    <h3>Fruity Whey Isolate</h3>
+                    <p class="preis">44,90€</p>
+                    <button class="in-den-Warenkorb">In den Warenkorb</button>
+                </div>
+
+                <div>
+                    <img src="../assets/images/IsoClear_908g_BlueRaspberryFlavor_2024x2024_shop_1-clqQsHlj_a50aff61-5069-445d-b37c-baa40b9c99a7.webp" alt="">
+                    <h3>Isoclear Whey Isolate</h3>
+                    <p class="preis">49,90€</p>
+                    <button class="in-den-Warenkorb">In den Warenkorb</button>
+                </div>
+
+                <div>
+                    <img src="../assets/images/EliteWhey_908g_ChocolateFlavor_2024x2024_shop-Y3FWgntx_13d8ff0e-6146-49bd-bfa8-829ad8e05dc1.webp" alt="">
+                    <h3>Elite Whey</h3>
+                    <p class="preis">54,90€</p>
+                    <button class="in-den-Warenkorb">In den Warenkorb</button>
+                </div>
+            </div>
+
+            <div class="shop-box" id="vitalstoffe">
+                <div>
+                    <img src="../assets/images/Omega3_300Caps_2024x2024_shop-4XTy1uMU_b3c86bb0-aa9d-4b99-8870-7efc254a198d.webp" alt="">
+                    <h3>Omega-3 Kapseln</h3>
+                    <p class="preis">16,90€</p>
+                    <button class="in-den-Warenkorb">In den Warenkorb</button>
+                </div>
+
+                <div>
+                    <img src="../assets/images/Zinc_120Caps_2024x2024_shop-P3w8LX-3_645aed25-d804-430e-a77c-4826ca988065.webp" alt="">
+                    <h3>Zink Kapseln</h3>
+                    <p class="preis">9,90€</p>
+                    <button class="in-den-Warenkorb">In den Warenkorb</button>
+                </div>
+
+                <div>
+                    <img src="../assets/images/Magnesium_120caps_2024x2024_shop-Dc_B-4Rl_db29a2ff-edfb-4f94-89e1-527b41207e59.webp" alt="">
+                    <h3>Magnesium Kapseln</h3>
+                    <p class="preis">14,90€</p>
+                    <button class="in-den-Warenkorb">In den Warenkorb</button>
+                </div>
+
+                <div>
+                    <img src="../assets/images/Melatonin_Spray_50ml_GreenAppleFlavor_2024x2024_shop_16289af0-3975-4461-9013-9a40e131d5f5.webp" alt="">
+                    <h3>Melatonin Night Spray</h3>
+                    <p class="preis">26,90€</p>
+                    <button class="in-den-Warenkorb">In den Warenkorb</button>
+                </div>
+            </div>
+
+            <div class="shop-box" id="performance">
+                <div>
+                    <img src="../assets/images/UltrapureCreatine_500g_Beutel_NeutralFlavor_2024x2024_shop-Rr-OkVi1_8914707b-67e6-4466-91e7-433a2697cea0.webp" alt="">
+                    <h3>Creatine Pulver</h3>
+                    <p class="preis">19,90€</p>
+                    <button class="in-den-Warenkorb">In den Warenkorb</button>
+                </div>
+
+                <div>
+                    <img src="../assets/images/Aminos_400g_GreenAppleFlavor_2024x2024_shop-cM1_MTSQ_d8f70a5a-957f-43d3-9ab2-13c592b30fe1.webp" alt="">
+                    <h3>Aminos: EAA+</h3>
+                    <p class="preis">29,90€</p>
+                    <button class="in-den-Warenkorb">In den Warenkorb</button>
+                </div>
+                
+                <div>
+                    <img src="../assets/images/CrankPumpPro_450g_StrawberryKiwiFlavor_2024x2024_shop-gOy8N1us_f760abfc-d3b7-4c9c-b3da-7ae933f8ed82.webp" alt="">
+                    <h3>Pump Booster</h3>
+                    <p class="preis">39,90€</p>
+                    <button class="in-den-Warenkorb">In den Warenkorb</button>
+                </div>
+
+                <div>
+                    <img src="../assets/images/IntraWorkout_750g_PeachIcedTeaFlavor_2024x2024_shop-4yaMw9-8_a689218e-710a-478c-8677-2a2706d02bde.webp" alt="">
+                    <h3>Intra Workout</h3>
+                    <p class="preis">32,90€</p>
+                    <button class="in-den-Warenkorb">In den Warenkorb</button>
+                </div>
+            </div>
+
+            <div class="shop-box" id="food & snacks">
+                <div>
+                    <img src="../assets/images/DesignerRicePudding_3000g_NeutralFlavor_2024x2024_shop-a6Rv5NNH_ee471257-6d21-470c-a5aa-300c86b5df69.webp" alt="">
+                    <h3>RicePudding</h3>
+                    <p class="preis">13,90€</p>
+                    <button class="in-den-Warenkorb">In den Warenkorb</button>
+                </div>
+
+                <div>
+                    <img src="../assets/images/DesignerBar_45g_Tray_DarkCookieWhiteChocFlavor_2024x2024_shop--jPGtDgb_51211374-dfe5-46bb-8758-1040edc4d77a.webp" alt="">
+                    <h3>DesignerBar</h3>
+                    <p class="preis">24,90€</p>
+                    <button class="in-den-Warenkorb">In den Warenkorb</button>
+                </div>
+
+                <div>
+                    <img src="../assets/images/Penutbutter_1000g_Smooth_2024x2024_shop-NMor3h-k_3ca16909-5f67-4447-abaf-fc4ddffd1d96.webp" alt="">
+                    <h3>Erdnussbutter</h3>
+                    <p class="preis">12,90€</p>
+                    <button class="in-den-Warenkorb">In den Warenkorb</button>
+                </div>
+
+                <div>
+                    <img src="../assets/images/DesignerProteinSpread_HazelnutFlavor_2024x2024_shop-NpJWFDZh_37485658-fa90-4974-a6d4-f879f477a771.webp" alt="">
+                    <h3>Protein-Aufstrich</h3>
+                    <p class="preis">6,90€</p>
+                    <button class="in-den-Warenkorb">In den Warenkorb</button>
+                </div>
+            </div>
+
+            <div class="shop-box" id="kleidung & zubehör">
+                <div>
+                    <img src="../assets/images/FittedT_Shirt1_2024x2024_shop_57ad5906-a364-4eb0-b37d-30219989b124.webp" alt="">
+                    <h3>Athlete T-Shirt</h3>
+                    <p class="preis">20,93€</p>
+                    <button class="in-den-Warenkorb">In den Warenkorb</button>
+                </div>
+
+                <div>
+                    <img src="../assets/images/StandardShaker_Black_2024x2024_shop-W1UrqMmK_99d1e518-de7d-42f8-b444-947d97d3c27b.webp" alt="">
+                    <h3>Shaker</h3>
+                    <p class="preis">4,90€</p>
+                    <button class="in-den-Warenkorb">In den Warenkorb</button>
+                </div>
+
+                <div>
+                    <img src="../assets/images/ESN_handtuch_knick_v1_2024x2024_shop-BVGXNp8j_d08ed3f5-fcbd-4025-b85c-418e2892d2f2.webp" alt="">
+                    <h3>Gym Towel</h3>
+                    <p class="preis">14,90€</p>
+                    <button class="in-den-Warenkorb">In den Warenkorb</button>
+                </div>
+
+                <div>
+                    <img src="../assets/images/backpack2_2024x2024_shop-f844FbKB_df21c28f-78f1-4a26-8b8d-4fbf65a0b90d.webp" alt="">
+                    <h3>Rucksach Army Style</h3>
+                    <p class="preis">119,90€</p>
+                    <button class="in-den-Warenkorb">In den Warenkorb</button>
+                </div>
+            </div>
+        </div>
+        
+</body>
+
+</html>
