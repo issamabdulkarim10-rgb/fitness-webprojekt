@@ -1,26 +1,47 @@
-Fitness-Webportal
 
-Dieses Projekt ist eine Webanwendung, die im ersten Ausbildungsjahr zum Fachinformatiker für Anwendungsentwicklung entstanden ist.
+# Fitness Webportal (Frontend-Projekt)
 
-Funktionen:
-* Benutzerkonto (Login & Registrierung)
+Dieses Projekt ist eine Webanwendung, entwickelt im ersten Ausbildungsjahr im Rahmen der Ausbildung zum Fachinformatiker für Anwendungsentwicklung.
+
+---
+
+## Funktionen
+
+* Benutzerkonto (Login & Registrierung mit LocalStorage)
 * Trainingsplan-Generator
-* Übersicht über Fitnesskurse
+* Übersicht von Fitnesskursen
 * Onlineshop mit Warenkorb (LocalStorage)
 * Kontaktbereich
 
-Technologien:
+---
+
+## Technologien
+
 * HTML
 * CSS
 * JavaScript
 * jQuery
 
-Projektstruktur:
-* index.html → Startseite
-* pages/ → Unterseiten (Kurse, Shop, Konto, etc.)
-* css/ → Styles
-* js/ → JavaScript-Logik
-* assets/ → Bilder
+---
 
-Hinweis:
-Dieses Projekt ist ein reines Frontend-Projekt ohne Backend-Anbindung.
+## Projektstruktur
+
+* `index.html` – Startseite
+* `pages/` – Unterseiten (Kurse, Shop, Konto, etc.)
+* `css/` – Styling
+* `js/` – JavaScript-Logik
+* `assets/` – Bilder
+
+---
+
+## Besonderheiten
+
+* Umsetzung von Benutzerinteraktionen mit JavaScript
+* Nutzung von LocalStorage zur Datenspeicherung im Browser
+* Strukturierte Trennung von Layout, Styling und Logik
+
+---
+
+## Hinweis
+
+Reines Frontend-Projekt ohne Backend-Anbindung.
